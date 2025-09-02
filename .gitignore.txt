@@ -1,8 +1,0 @@
-# Ignorar arquivos locais de configuração
-
-Resources/Raw/supabase.json
-
-# Pastas padrão do .NET/Visual Studio
-bin/
-obj/
-.vs/
